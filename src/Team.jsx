@@ -75,7 +75,7 @@ const programCoordinator = [
     {
       unit: 'Unit 01 Nilachal',
       members: [
-        { name: 'Dr. Kalyan Raidongia', position: 'PO', image: 'assets/staff/unit1/1.png' },
+        { name: 'Dr.Atanu Bhuyan', position: 'PO', image: 'assets/staff/unit1/Atanu Bhuyan.png' },
         { name: 'Mrs. Pallabita Barooah Choudhury', position: 'APO', image: 'assets/staff/unit1/2.png' }
       ]
     },
@@ -89,15 +89,15 @@ const programCoordinator = [
     {
       unit: 'Unit 03 Sandhyachal',
       members: [
-        // { name: 'Dr. Nipjyoti Bharadwaj', position: 'PO', image: 'assets/staff/unit3/9.png' },
+        { name: 'Dr.Samudrajit Thapa', position: 'PO', image: 'assets/staff/unit3/Samudrajit Thapa.jpeg' },
         { name: 'Mr. Manash Protim Dutta', position: 'APO', image: 'assets/staff/unit3/10.png' }
       ]
     },
     {
       unit: 'Unit 04 Bhasmachal',
       members: [
-        { name: 'Dr. Manish Bhatt', position: 'PO', image: 'assets/staff/unit4/12.png' },
-        { name: 'Mr. Kalyan Boro', position: 'APO', image: 'assets/staff/unit4/13.png' }
+        { name: 'Dr. Manish Bhatt', position: 'PO', image: 'assets/staff/unit4/13.png' },
+        { name: 'Mr. Kalyan Boro', position: 'APO', image: 'assets/staff/unit4/12.png' }
       ]
     },
     {
